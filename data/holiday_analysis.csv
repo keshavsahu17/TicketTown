@@ -1,0 +1,3 @@
+day_type,total_days,total_bookings,confirmed_bookings,confirmed_per_day,revenue
+Normal Day,29,14501,13037,449.55,4209070.0
+Public Holiday,1,500,450,450.0,167180.0
