@@ -1,0 +1,6 @@
+2026-12-06 21:19:50,931 - INFO - ETL pipeline started
+2026-12-06 21:19:50,932 - INFO - Extracted 17 holiday records
+2026-12-06 21:19:50,933 - INFO - Removed 0 invalid or duplicate records
+2026-12-06 21:19:50,933 - INFO - New records inserted: 0
+2026-12-06 21:19:50,933 - INFO - Total holidays: 17
+2026-12-06 21:19:50,934 - INFO - ETL pipeline completed

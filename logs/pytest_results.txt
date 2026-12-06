@@ -1,0 +1,21 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.14.6, pytest-9.2.0, pluggy-1.7.0 -- /Users/keshav/TicketTown/venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/keshav/TicketTown
+plugins: Faker-40.69.0
+collecting ... collected 12 items
+
+tests/test_booking.py::test_dynamic_pricing[2026-01-01-Regular-False-20000] PASSED [  8%]
+tests/test_booking.py::test_dynamic_pricing[2026-01-03-Regular-False-24000] PASSED [ 16%]
+tests/test_booking.py::test_dynamic_pricing[2026-08-15-Regular-True-26000] PASSED [ 25%]
+tests/test_booking.py::test_dynamic_pricing[2026-08-15-Premium-True-32500] PASSED [ 33%]
+tests/test_booking.py::test_create_booking PASSED                        [ 41%]
+tests/test_booking.py::test_double_booking PASSED                        [ 50%]
+tests/test_booking.py::test_invalid_customer PASSED                      [ 58%]
+tests/test_booking.py::test_wrong_venue_trigger PASSED                   [ 66%]
+tests/test_booking.py::test_update_booking PASSED                        [ 75%]
+tests/test_booking.py::test_update_rollback PASSED                       [ 83%]
+tests/test_booking.py::test_cancel_booking PASSED                        [ 91%]
+tests/test_booking.py::test_delete_booking PASSED                        [100%]
+
+============================== 12 passed in 0.06s ==============================
